@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api
-          image: ghcr.io/haseebahmad22/mlops-lab:sha-3e111a1
+          image: ghcr.io/haseebahmad22/mlops-lab:sha-b8e46ee
           ports:
             - containerPort: 8000
           readinessProbe:
